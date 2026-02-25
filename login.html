@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login</title>
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link href="style.css" rel='stylesheet'>
+
+</head>
+
+<body>
+
+    <div class="wrapper">
+        <form id="form" action="" onsubmit="loginUser()">
+            <h1>login</h1>
+            <div class="error">
+                <div class="p" id="error"></div>
+            </div>
+            <div class="input-box">
+                <input type="text" placeholder="Username" id="username" required>
+                <i class='bx bxs-user'></i>
+            </div>
+
+            <div class="input-box">
+                <input type="password" placeholder="Password" id="password" required>
+                <i class='bx bxs-lock-alt'></i>
+            </div>
+
+            <div class="remember-forgot">
+                <label><input type="checkbox">Remember me</label>
+                <a href="#">Forgot password</a>
+            </div>
+
+            <button type="submit" class="btn" id="submit" >login</button>
+
+            <div class="Register-link">
+                <p>Don't have an account?
+                    <a href="url">Register</a></p>
+            </div>
+
+        </form>
+    </div>
+    </div>
+</body>
+
+<script src="script.js"></script>
+</html>
